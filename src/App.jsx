@@ -1,4 +1,4 @@
-import Post from "./Elements/Post";
+import Post from "./Post";
 
 function App() {
   return <Post />;
